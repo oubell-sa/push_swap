@@ -11,7 +11,7 @@ typedef struct s_node
 
 typedef struct s_stack
 {
-    t_node *stack;
+    t_node *node;
     int size;
     char name;
 }               t_stack;
