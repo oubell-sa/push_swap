@@ -36,5 +36,6 @@ void    ft_add_front(t_stack *stack, t_node *node);
 t_node  *ft_pop_front(t_stack *stack);
 t_node  *ft_pop_back(t_stack *stack);
 t_stack *ft_create_stack(char name);
+void    ft_clear_stack(t_stack **stack);
 
 #endif
