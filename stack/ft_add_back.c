@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 18:39:05 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/03 13:15:50 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/12/03 14:09:43 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,10 @@ void    ft_add_back(t_stack *stack, t_node *node)
     if (!stack->node)
     {
         stack->node = node;
+        node->next = node;
+        node->prev = node;
         stack->size++;
+        return ;
     }
     last = stack->node->prev; // we have address of the last node with stack->node->prev;
     node->next = stack->node; // we link the node with next node it head(stack->node);
