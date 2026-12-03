@@ -1,10 +1,13 @@
 #ifndef PUSH_SWAP_H
 #define PUSH_SWAP_H
 
+#include "stdlib.h"
+#include <stdio.h>
 typedef struct s_node
 {
     int num;
     int index;
+    //int rank;
     struct s_node *next;
     struct s_node *prev;
 }               t_node;
@@ -15,5 +18,11 @@ typedef struct s_stack
     int size;
     char name;
 }               t_stack;
+
+
+//operations
+void sa(t_stack *a);
+void sb(t_stack *b);
+void ss(t_stack a, t_stack *b);
 
 #endif
