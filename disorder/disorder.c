@@ -1,7 +1,18 @@
-// لمعرفة نسبة التشويش و هم اعطوها لنا ك Pseudocode
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   disorder.c                                         :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/02 20:26:49 by mgougriz          #+#    #+#             */
+/*   Updated: 2026/12/03 11:36:48 by saoubell         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include"push_swap.h"
 
+// fonction to calcule disorder it Pseudocode in pdf
 double ft_compute_disorder(t_stack *stack)
 {
     int mistakes;
